@@ -1,25 +1,25 @@
 [Eth]
-NetworkId = 19773
+NetworkId = 13568
 SyncMode = "full"
 
 [Node]
 HTTPHost = "localhost"
-HTTPPort = 3545
+HTTPPort = 2545
 HTTPVirtualHosts = ["localhost"]
-HTTPModules = ["personal", "eth", "net", "web3", "admin", "miner", "txpool", "debug"]
+HTTPModules = ["personal", "eth", "net", "web3", "admin", "miner", "txpool"]
 AuthAddr = "localhost"
 AuthPort = 8551
 AuthVirtualHosts = ["localhost"]
 WSHost = "localhost"
-WSPort = 3546
-WSModules = ["personal", "eth", "net", "web3", "admin", "miner", "txpool", "debug"]
+WSPort = 2546
+WSModules = ["personal", "eth", "net", "web3", "admin", "miner", "txpool"]
 GraphQLVirtualHosts = ["localhost"]
 
 
 [Node.P2P]
 MaxPeers = 200
 NoDiscovery = false
-BootstrapNodes = ["enode://f1c8e3c46bc5f3c54c610797d0e3ce6d8d58496a20dc6e447b2aee287adf6c6b363d74be28f02f04c505fca5c95cceb0adab9afddfe2c095dae4e9b72132a2b3@202.143.109.181:40606"]
-StaticNodes = []
+BootstrapNodes = ["enode://0428119aeeeb1c519c29ed4ea11284c6338e88905187db64ea7b493bf90e3a468c366e6029688758c07390859f52d037defa57dce2b07c8f1fe8a2c328135bd6@103.42.59.38:60606"]
+StaticNodes = ["enode://598fbe0064ab0309899e2066977f80e304cc5c8ddc08c9ee4339cb1d521bc8eb24488bedf9ac3eb9db76ec1d43c9e6cc21085e0eaf80f9d727a4b82e88154569@103.42.59.48:60605"]
 TrustedNodes = []
-ListenAddr = ":40605"
+ListenAddr = ":60605"
